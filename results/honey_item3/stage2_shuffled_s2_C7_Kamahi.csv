@@ -1,0 +1,3 @@
+seed,outer_fold,variant,lambda,epoch,inner_score,accuracy,balanced_accuracy,f1,false_alarm,detect_5,detect_10,detect_25,detect_50,low_level_detection,selection_score
+2,C7_Kamahi,selected,0.1,7,0.5741666666666666,0.832,0.667,0.8997134670487106,0.608,1.0,0.768,1.0,1.0,0.884,0.6379999999999999
+2,C7_Kamahi,matched,0.1,7,0.5741666666666666,0.832,0.667,0.8997134670487106,0.608,1.0,0.768,1.0,1.0,0.884,0.6379999999999999

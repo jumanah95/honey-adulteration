@@ -1,0 +1,417 @@
+{
+ "heldout_pooled": {
+  "M0": {
+   "selection_score": [
+    0.5957619047619046,
+    0.011518858391327477
+   ],
+   "low_level_detection": [
+    0.8006666666666667,
+    0.057184642460483465
+   ],
+   "detect_5": [
+    0.7679999999999999,
+    0.10694391053257774
+   ],
+   "detect_10": [
+    0.8333333333333334,
+    0.02267891825756542
+   ],
+   "detect_25": [
+    0.8811428571428572,
+    0.06145979273028003
+   ],
+   "detect_50": [
+    1.0,
+    0.0
+   ],
+   "false_alarm": [
+    0.6091428571428571,
+    0.0771830583081282
+   ],
+   "balanced_accuracy": [
+    0.630568356374808,
+    0.017753308541826864
+   ],
+   "f1": [
+    0.8665387258617429,
+    0.017458908335326786
+   ],
+   "accuracy": [
+    0.7819649122807016,
+    0.021587247013233057
+   ]
+  },
+  "M1": {
+   "selection_score": [
+    0.5851309523809524,
+    0.030903431991342545
+   ],
+   "low_level_detection": [
+    0.8095,
+    0.10867842472174502
+   ],
+   "detect_5": [
+    0.757,
+    0.15346986674914395
+   ],
+   "detect_10": [
+    0.8620000000000001,
+    0.09179869280115045
+   ],
+   "detect_25": [
+    0.9028571428571429,
+    0.09340017043204307
+   ],
+   "detect_50": [
+    1.0,
+    0.0
+   ],
+   "false_alarm": [
+    0.6392380952380953,
+    0.04881396030940779
+   ],
+   "balanced_accuracy": [
+    0.6202519201228879,
+    0.016174527890746932
+   ],
+   "f1": [
+    0.8681589930748698,
+    0.03864603213641977
+   ],
+   "accuracy": [
+    0.7841403508771929,
+    0.05411400025024975
+   ]
+  },
+  "M1-shuffled": {
+   "selection_score": [
+    0.5930357142857142,
+    0.018910672129994775
+   ],
+   "low_level_detection": [
+    0.8268333333333334,
+    0.09652762989596977
+   ],
+   "detect_5": [
+    0.7913333333333332,
+    0.11393126582871503
+   ],
+   "detect_10": [
+    0.8623333333333334,
+    0.09555277773740191
+   ],
+   "detect_25": [
+    0.9127619047619048,
+    0.07688917725032106
+   ],
+   "detect_50": [
+    1.0,
+    0.0
+   ],
+   "false_alarm": [
+    0.6407619047619048,
+    0.06297478169276732
+   ],
+   "balanced_accuracy": [
+    0.6250814132104454,
+    0.0045810191256941656
+   ],
+   "f1": [
+    0.874535347691744,
+    0.030539024994406735
+   ],
+   "accuracy": [
+    0.792982456140351,
+    0.04265448810493448
+   ]
+  },
+  "M1-shuffled (matched epoch)": {
+   "selection_score": [
+    0.5800833333333334,
+    0.02960432808723409
+   ],
+   "low_level_detection": [
+    0.8108333333333334,
+    0.12157953501035164
+   ],
+   "detect_5": [
+    0.7593333333333332,
+    0.16900986164521095
+   ],
+   "detect_10": [
+    0.8623333333333334,
+    0.09555277773740191
+   ],
+   "detect_25": [
+    0.8860952380952382,
+    0.11259511474280566
+   ],
+   "detect_50": [
+    1.0,
+    0.0
+   ],
+   "false_alarm": [
+    0.6506666666666666,
+    0.06291252971036708
+   ],
+   "balanced_accuracy": [
+    0.612989247311828,
+    0.012646240543661761
+   ],
+   "f1": [
+    0.86496586362746,
+    0.04366852567855459
+   ],
+   "accuracy": [
+    0.7795087719298245,
+    0.060184143403946906
+   ]
+  },
+  "M2": {
+   "selection_score": [
+    0.5853333333333333,
+    0.022649005849846852
+   ],
+   "low_level_detection": [
+    0.8159999999999998,
+    0.10621793633845458
+   ],
+   "detect_5": [
+    0.7669999999999999,
+    0.14080838043241603
+   ],
+   "detect_10": [
+    0.8649999999999999,
+    0.0929677363390117
+   ],
+   "detect_25": [
+    0.9043809523809525,
+    0.09377233974195306
+   ],
+   "detect_50": [
+    1.0,
+    0.0
+   ],
+   "false_alarm": [
+    0.6453333333333333,
+    0.06171781295034806
+   ],
+   "balanced_accuracy": [
+    0.6190537634408603,
+    0.007455357211472708
+   ],
+   "f1": [
+    0.8696690527249683,
+    0.036512573186571
+   ],
+   "accuracy": [
+    0.7860350877192982,
+    0.05055715433159742
+   ]
+  }
+ },
+ "m2_modes": [
+  {
+   "seed": 0,
+   "outer_fold": "C10_MultiFloral",
+   "per_channel": false,
+   "fallback_missed_tolerance": false
+  },
+  {
+   "seed": 0,
+   "outer_fold": "C1_Clover",
+   "per_channel": false,
+   "fallback_missed_tolerance": false
+  },
+  {
+   "seed": 0,
+   "outer_fold": "C7_BorageField",
+   "per_channel": false,
+   "fallback_missed_tolerance": false
+  },
+  {
+   "seed": 0,
+   "outer_fold": "C7_Kamahi",
+   "per_channel": false,
+   "fallback_missed_tolerance": false
+  },
+  {
+   "seed": 0,
+   "outer_fold": "C7_Rewarewa",
+   "per_channel": true,
+   "fallback_missed_tolerance": true
+  },
+  {
+   "seed": 0,
+   "outer_fold": "C8_ManukaBlend",
+   "per_channel": false,
+   "fallback_missed_tolerance": false
+  },
+  {
+   "seed": 0,
+   "outer_fold": "C9_Manuka",
+   "per_channel": false,
+   "fallback_missed_tolerance": false
+  },
+  {
+   "seed": 1,
+   "outer_fold": "C10_MultiFloral",
+   "per_channel": false,
+   "fallback_missed_tolerance": false
+  },
+  {
+   "seed": 1,
+   "outer_fold": "C1_Clover",
+   "per_channel": true,
+   "fallback_missed_tolerance": true
+  },
+  {
+   "seed": 1,
+   "outer_fold": "C7_BorageField",
+   "per_channel": true,
+   "fallback_missed_tolerance": true
+  },
+  {
+   "seed": 1,
+   "outer_fold": "C7_Kamahi",
+   "per_channel": false,
+   "fallback_missed_tolerance": false
+  },
+  {
+   "seed": 1,
+   "outer_fold": "C7_Rewarewa",
+   "per_channel": false,
+   "fallback_missed_tolerance": false
+  },
+  {
+   "seed": 1,
+   "outer_fold": "C8_ManukaBlend",
+   "per_channel": false,
+   "fallback_missed_tolerance": false
+  },
+  {
+   "seed": 1,
+   "outer_fold": "C9_Manuka",
+   "per_channel": false,
+   "fallback_missed_tolerance": false
+  },
+  {
+   "seed": 2,
+   "outer_fold": "C10_MultiFloral",
+   "per_channel": false,
+   "fallback_missed_tolerance": false
+  },
+  {
+   "seed": 2,
+   "outer_fold": "C1_Clover",
+   "per_channel": false,
+   "fallback_missed_tolerance": false
+  },
+  {
+   "seed": 2,
+   "outer_fold": "C7_BorageField",
+   "per_channel": false,
+   "fallback_missed_tolerance": false
+  },
+  {
+   "seed": 2,
+   "outer_fold": "C7_Kamahi",
+   "per_channel": false,
+   "fallback_missed_tolerance": false
+  },
+  {
+   "seed": 2,
+   "outer_fold": "C7_Rewarewa",
+   "per_channel": false,
+   "fallback_missed_tolerance": false
+  },
+  {
+   "seed": 2,
+   "outer_fold": "C8_ManukaBlend",
+   "per_channel": true,
+   "fallback_missed_tolerance": true
+  },
+  {
+   "seed": 2,
+   "outer_fold": "C9_Manuka",
+   "per_channel": true,
+   "fallback_missed_tolerance": true
+  }
+ ],
+ "fp32_onnx_check_max_abs_diff": 2.86102294921875e-06,
+ "fp32_onnx_all_predictions_equal": true,
+ "cost": {
+  "M0": {
+   "params_detection_path": 49154,
+   "macs": 85314,
+   "onnx_mb": 0.197734,
+   "latency_median_ms": 0.0345849998666381,
+   "latency_iqr_ms": 0.011847250220853311,
+   "latency_round_medians_ms": [
+    0.03427499996178085,
+    0.03855999989355041,
+    0.022269999817581265
+   ],
+   "peak_inference_memory_mb": 57.31640625,
+   "memory_above_runtime_mb": 11.203125
+  },
+  "M1": {
+   "params_detection_path": 49154,
+   "macs": 85314,
+   "onnx_mb": 0.197734,
+   "latency_median_ms": 0.028030000066792127,
+   "latency_iqr_ms": 0.018071500107907923,
+   "latency_round_medians_ms": [
+    0.039329499941231916,
+    0.021549999928538455,
+    0.021584500018434483
+   ],
+   "peak_inference_memory_mb": 57.33984375,
+   "memory_above_runtime_mb": 11.2265625,
+   "params_training_with_reg_head": 49219
+  },
+  "M2": {
+   "params_detection_path": 49154,
+   "macs": 85314,
+   "onnx_mb": 0.055195,
+   "latency_median_ms": 0.027764499918703223,
+   "latency_iqr_ms": 0.02108749993112724,
+   "latency_round_medians_ms": [
+    0.05100499993204721,
+    0.027349499987394665,
+    0.024779999876045622
+   ],
+   "peak_inference_memory_mb": 57.19140625,
+   "memory_above_runtime_mb": 11.078125
+  },
+  "runtime_only_memory_mb": 46.11328125,
+  "M2_executed_ops": [
+   "DequantizeLinear",
+   "Flatten",
+   "MaxPool",
+   "QGemm",
+   "QLinearConv",
+   "QuantizeLinear",
+   "Tanh",
+   "Transpose",
+   "Unsqueeze"
+  ],
+  "M1_executed_ops": [
+   "Flatten",
+   "FusedConv",
+   "FusedGemm",
+   "Gemm",
+   "MaxPool",
+   "Unsqueeze"
+  ],
+  "environment": {
+   "cpu": "AMD EPYC 7B12",
+   "torch": "2.14.1+cpu",
+   "onnxruntime": "1.32.0",
+   "python": "3.13.18"
+  }
+ },
+ "quick_run": false,
+ "total_runtime_min": 27.53360637029012
+}

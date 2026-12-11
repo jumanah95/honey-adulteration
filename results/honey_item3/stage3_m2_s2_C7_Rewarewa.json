@@ -1,0 +1,36 @@
+{
+ "seed": 2,
+ "outer_fold": "C7_Rewarewa",
+ "per_channel": false,
+ "inner_loss_low_pt": 0.013666666666666494,
+ "inner_fa_rise_pt": -0.03066666666666673,
+ "inner_loss_low_pc": 0.008999999999999897,
+ "inner_fa_rise_pc": 0.0706666666666666,
+ "fallback_missed_tolerance": false,
+ "fp32_onnx_vs_torch_max_abs_diff": 1.430511474609375e-06,
+ "fp32_onnx_same_predictions": true,
+ "m2": {
+  "accuracy": 0.7173333333333334,
+  "balanced_accuracy": 0.576,
+  "f1": 0.8250825082508251,
+  "false_alarm": 0.848,
+  "detect_5": 1.0,
+  "detect_10": 1.0,
+  "detect_25": NaN,
+  "detect_50": NaN,
+  "low_level_detection": 1.0,
+  "selection_score": 0.5760000000000001
+ },
+ "m2_other_mode": {
+  "accuracy": 0.7093333333333334,
+  "balanced_accuracy": 0.5640000000000001,
+  "f1": 0.8210180623973727,
+  "false_alarm": 0.872,
+  "detect_5": 1.0,
+  "detect_10": 1.0,
+  "detect_25": NaN,
+  "detect_50": NaN,
+  "low_level_detection": 1.0,
+  "selection_score": 0.5640000000000001
+ }
+}

@@ -1,0 +1,3 @@
+seed,outer_fold,variant,lambda,epoch,inner_score,accuracy,balanced_accuracy,f1,false_alarm,detect_5,detect_10,detect_25,detect_50,low_level_detection,selection_score
+2,C8_ManukaBlend,selected,0.1,1,0.6425,0.6464,0.404,0.7852283770651117,1.0,0.864,0.696,0.672,1.0,0.78,0.39
+2,C8_ManukaBlend,matched,0.1,1,0.6425,0.6464,0.404,0.7852283770651117,1.0,0.864,0.696,0.672,1.0,0.78,0.39

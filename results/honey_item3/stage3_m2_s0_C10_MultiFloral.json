@@ -1,0 +1,36 @@
+{
+ "seed": 0,
+ "outer_fold": "C10_MultiFloral",
+ "per_channel": false,
+ "inner_loss_low_pt": -0.014000000000000012,
+ "inner_fa_rise_pt": 0.00666666666666671,
+ "inner_loss_low_pc": -0.030666666666666842,
+ "inner_fa_rise_pc": 0.010666666666666713,
+ "fallback_missed_tolerance": false,
+ "fp32_onnx_vs_torch_max_abs_diff": 2.86102294921875e-06,
+ "fp32_onnx_same_predictions": true,
+ "m2": {
+  "accuracy": 0.6666666666666666,
+  "balanced_accuracy": 0.75,
+  "f1": 0.6666666666666666,
+  "false_alarm": 0.0,
+  "detect_5": 0.0,
+  "detect_10": NaN,
+  "detect_25": NaN,
+  "detect_50": 1.0,
+  "low_level_detection": 0.0,
+  "selection_score": 0.5
+ },
+ "m2_other_mode": {
+  "accuracy": 0.6666666666666666,
+  "balanced_accuracy": 0.75,
+  "f1": 0.6666666666666666,
+  "false_alarm": 0.0,
+  "detect_5": 0.0,
+  "detect_10": NaN,
+  "detect_25": NaN,
+  "detect_50": 1.0,
+  "low_level_detection": 0.0,
+  "selection_score": 0.5
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "seed": 1,
+ "outer_fold": "C9_Manuka",
+ "per_channel": false,
+ "inner_loss_low_pt": 0.001333333333333353,
+ "inner_fa_rise_pt": 0.0026666666666666228,
+ "inner_loss_low_pc": -0.0013333333333332975,
+ "inner_fa_rise_pc": 0.11333333333333331,
+ "fallback_missed_tolerance": false,
+ "fp32_onnx_vs_torch_max_abs_diff": 2.86102294921875e-06,
+ "fp32_onnx_same_predictions": true,
+ "m2": {
+  "accuracy": 0.5617777777777778,
+  "balanced_accuracy": 0.7010000000000001,
+  "f1": 0.6792452830188679,
+  "false_alarm": 0.12,
+  "detect_5": 0.176,
+  "detect_10": 0.54,
+  "detect_25": 0.372,
+  "detect_50": 1.0,
+  "low_level_detection": 0.358,
+  "selection_score": 0.619
+ },
+ "m2_other_mode": {
+  "accuracy": 0.5751111111111111,
+  "balanced_accuracy": 0.7085,
+  "f1": 0.6920103092783505,
+  "false_alarm": 0.12,
+  "detect_5": 0.216,
+  "detect_10": 0.54,
+  "detect_25": 0.392,
+  "detect_50": 1.0,
+  "low_level_detection": 0.378,
+  "selection_score": 0.629
+ }
+}

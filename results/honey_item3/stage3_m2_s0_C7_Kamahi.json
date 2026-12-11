@@ -1,0 +1,36 @@
+{
+ "seed": 0,
+ "outer_fold": "C7_Kamahi",
+ "per_channel": false,
+ "inner_loss_low_pt": -0.0006666666666667043,
+ "inner_fa_rise_pt": -0.029333333333333378,
+ "inner_loss_low_pc": -0.0076666666666667105,
+ "inner_fa_rise_pc": -0.022666666666666724,
+ "fallback_missed_tolerance": false,
+ "fp32_onnx_vs_torch_max_abs_diff": 2.384185791015625e-06,
+ "fp32_onnx_same_predictions": true,
+ "m2": {
+  "accuracy": 0.872,
+  "balanced_accuracy": 0.731,
+  "f1": 0.9235181644359465,
+  "false_alarm": 0.504,
+  "detect_5": 0.888,
+  "detect_10": 0.976,
+  "detect_25": 1.0,
+  "detect_50": 1.0,
+  "low_level_detection": 0.9319999999999999,
+  "selection_score": 0.714
+ },
+ "m2_other_mode": {
+  "accuracy": 0.8288,
+  "balanced_accuracy": 0.578,
+  "f1": 0.9029918404351768,
+  "false_alarm": 0.84,
+  "detect_5": 0.984,
+  "detect_10": 1.0,
+  "detect_25": 1.0,
+  "detect_50": 1.0,
+  "low_level_detection": 0.992,
+  "selection_score": 0.5760000000000001
+ }
+}
