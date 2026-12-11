@@ -1,9 +1,0 @@
-Raw: 8675 spectra, 128 bands (399.4-1063.8 nm), 13 products, 8 brands
-Missing values: 0; exact duplicate spectra: 0; value range: 0.021-1.160
-Label mismatches (|recorded - nominal| > 5): 25 rows in ['C10_ManukaUMF20']
-Filtered (7 products with pure samples): 5700 spectra; pure 1050, adulterated 4650
-Acquisitions per product-level group: [np.int64(6)]; spectra per product-level-acquisition group: [np.int64(25), np.int64(50)]
-Mean |difference| - Same image (segments): 0.0080
-Mean |difference| - Same product and level, different acquisition: 0.0231
-Mean |difference| - Same product, different level: 0.0729
-Mean |difference| - Different products (pure honey): 0.0931
