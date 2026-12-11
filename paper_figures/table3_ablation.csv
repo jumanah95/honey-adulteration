@@ -1,4 +1,0 @@
-model,low_level_detection,detect_5,detect_10,false_alarm,balanced_accuracy,auc_equal_weight
-M1,83.6 ± 9.2,79.3 ± 13.3,87.8 ± 11.6,68.0 ± 10.5,61.2 ± 3.5,74.0 ± 5.6
-M1-shuffled,84.9 ± 7.9,82.5 ± 8.2,87.3 ± 11.4,64.0 ± 14.2,63.6 ± 4.5,74.5 ± 6.1
-M1-shuffled (matched epoch),83.2 ± 10.3,79.0 ± 14.3,87.3 ± 11.4,69.5 ± 17.1,60.3 ± 5.3,74.8 ± 6.1

@@ -1,4 +1,0 @@
-model,accuracy,balanced_accuracy,f1,low_level_detection,false_alarm,auc_pure_vs_5_10_equal_weight,params_detection_path,size_MB_min_max,latency_ms_batch1_median
-M0,79.3 ± 3.9,62.4 ± 3.0,87.5 ± 2.6,81.6 ± 5.9,64.2 ± 3.1,75.5 ± 5.3,49154,0.198-0.198,0.0208
-M1,79.6 ± 3.8,61.2 ± 3.5,87.8 ± 2.7,83.6 ± 9.2,68.0 ± 10.5,74.0 ± 5.6,49154,0.198-0.198,0.0209
-M2,79.2 ± 2.6,59.6 ± 4.0,87.6 ± 2.1,83.8 ± 9.0,71.2 ± 13.6,73.8 ± 5.1,49154,0.055-0.056,0.0253
