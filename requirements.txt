@@ -1,0 +1,13 @@
+# Versions used for the reported results (Google Colab CPU runtime, Python 3.13.18).
+# Exact versions recorded by the scripts:
+torch==2.14.1        # CPU build (2.14.1+cpu)
+onnxruntime==1.32.0
+torchinfo==1.8.0
+# Major/minor versions recorded in Milestone 1:
+pandas==3.0.*
+numpy==2.5.*
+matplotlib==3.11.*
+# Versions not recorded (any recent version should work):
+onnx
+onnxscript
+scikit-learn
