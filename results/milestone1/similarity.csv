@@ -1,0 +1,9 @@
+comparison,mean_abs_diff
+"Same image
+(segments)",0.00799430852430183
+"Same product and level,
+different acquisition",0.023059767879807208
+"Same product,
+different level",0.07288908859683314
+"Different products
+(pure honey)",0.09311862131257441
