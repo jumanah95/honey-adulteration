@@ -1,0 +1,71 @@
+{
+ "M0": {
+  "params_detection_path": 49154,
+  "macs": 85314,
+  "onnx_mb": 0.197734,
+  "latency_median_ms": 0.0345849998666381,
+  "latency_iqr_ms": 0.011847250220853311,
+  "latency_round_medians_ms": [
+   0.03427499996178085,
+   0.03855999989355041,
+   0.022269999817581265
+  ],
+  "peak_inference_memory_mb": 57.31640625,
+  "memory_above_runtime_mb": 11.203125
+ },
+ "M1": {
+  "params_detection_path": 49154,
+  "macs": 85314,
+  "onnx_mb": 0.197734,
+  "latency_median_ms": 0.028030000066792127,
+  "latency_iqr_ms": 0.018071500107907923,
+  "latency_round_medians_ms": [
+   0.039329499941231916,
+   0.021549999928538455,
+   0.021584500018434483
+  ],
+  "peak_inference_memory_mb": 57.33984375,
+  "memory_above_runtime_mb": 11.2265625,
+  "params_training_with_reg_head": 49219
+ },
+ "M2": {
+  "params_detection_path": 49154,
+  "macs": 85314,
+  "onnx_mb": 0.055195,
+  "latency_median_ms": 0.027764499918703223,
+  "latency_iqr_ms": 0.02108749993112724,
+  "latency_round_medians_ms": [
+   0.05100499993204721,
+   0.027349499987394665,
+   0.024779999876045622
+  ],
+  "peak_inference_memory_mb": 57.19140625,
+  "memory_above_runtime_mb": 11.078125
+ },
+ "runtime_only_memory_mb": 46.11328125,
+ "M2_executed_ops": [
+  "DequantizeLinear",
+  "Flatten",
+  "MaxPool",
+  "QGemm",
+  "QLinearConv",
+  "QuantizeLinear",
+  "Tanh",
+  "Transpose",
+  "Unsqueeze"
+ ],
+ "M1_executed_ops": [
+  "Flatten",
+  "FusedConv",
+  "FusedGemm",
+  "Gemm",
+  "MaxPool",
+  "Unsqueeze"
+ ],
+ "environment": {
+  "cpu": "AMD EPYC 7B12",
+  "torch": "2.14.1+cpu",
+  "onnxruntime": "1.32.0",
+  "python": "3.13.18"
+ }
+}

@@ -1,0 +1,11 @@
+C10_MultiFloral: acquisitions 1-5 [5.0, 50.4] | all acquisitions [5.0, 50.4] | same
+C1_Clover: acquisitions 1-5 [5.29, 9.85, 10.0, 24.93, 25.0, 49.87, 50.0] | all acquisitions [5.29, 9.85, 10.0, 24.93, 25.0, 49.87, 50.0] | same
+C7_BorageField: acquisitions 1-5 [8.47, 10.0, 24.8, 49.8] | all acquisitions [8.47, 10.0, 24.8, 49.8] | same
+C7_Kamahi: acquisitions 1-5 [5.0, 9.98, 24.8, 50.1] | all acquisitions [5.0, 9.98, 24.8, 50.1] | same
+C7_Rewarewa: acquisitions 1-5 [5.1, 10.0] | all acquisitions [5.1, 10.0] | same
+C8_ManukaBlend: acquisitions 1-5 [5.1, 10.2, 24.9, 50.0] | all acquisitions [5.1, 10.2, 24.9, 50.0] | same
+C9_Manuka: acquisitions 1-5 [4.97, 5.0, 10.0, 24.9, 25.28, 50.0, 50.1] | all acquisitions [4.97, 5.0, 10.0, 24.9, 25.28, 50.0, 50.1] | same
+seed 0: shuffled targets on acquisitions 1-5 identical (old vs new code): True
+seed 1: shuffled targets on acquisitions 1-5 identical (old vs new code): True
+seed 2: shuffled targets on acquisitions 1-5 identical (old vs new code): True
+lists identical in all products: True
