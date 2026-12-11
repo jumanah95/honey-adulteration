@@ -1,0 +1,106 @@
+model,seed,outer_fold,reproduced
+M0,0,C10_MultiFloral,True
+M1,0,C10_MultiFloral,True
+M2,0,C10_MultiFloral,True
+M1-shuffled selected,0,C10_MultiFloral,True
+M1-shuffled matched,0,C10_MultiFloral,True
+M0,0,C1_Clover,True
+M1,0,C1_Clover,True
+M2,0,C1_Clover,True
+M1-shuffled selected,0,C1_Clover,True
+M1-shuffled matched,0,C1_Clover,True
+M0,0,C7_BorageField,True
+M1,0,C7_BorageField,True
+M2,0,C7_BorageField,True
+M1-shuffled selected,0,C7_BorageField,True
+M1-shuffled matched,0,C7_BorageField,True
+M0,0,C7_Kamahi,True
+M1,0,C7_Kamahi,True
+M2,0,C7_Kamahi,True
+M1-shuffled selected,0,C7_Kamahi,True
+M1-shuffled matched,0,C7_Kamahi,True
+M0,0,C7_Rewarewa,True
+M1,0,C7_Rewarewa,True
+M2,0,C7_Rewarewa,True
+M1-shuffled selected,0,C7_Rewarewa,True
+M1-shuffled matched,0,C7_Rewarewa,True
+M0,0,C8_ManukaBlend,True
+M1,0,C8_ManukaBlend,True
+M2,0,C8_ManukaBlend,True
+M1-shuffled selected,0,C8_ManukaBlend,True
+M1-shuffled matched,0,C8_ManukaBlend,True
+M0,0,C9_Manuka,True
+M1,0,C9_Manuka,True
+M2,0,C9_Manuka,True
+M1-shuffled selected,0,C9_Manuka,True
+M1-shuffled matched,0,C9_Manuka,True
+M0,1,C10_MultiFloral,True
+M1,1,C10_MultiFloral,True
+M2,1,C10_MultiFloral,True
+M1-shuffled selected,1,C10_MultiFloral,True
+M1-shuffled matched,1,C10_MultiFloral,True
+M0,1,C1_Clover,True
+M1,1,C1_Clover,True
+M2,1,C1_Clover,True
+M1-shuffled selected,1,C1_Clover,True
+M1-shuffled matched,1,C1_Clover,True
+M0,1,C7_BorageField,True
+M1,1,C7_BorageField,True
+M2,1,C7_BorageField,True
+M1-shuffled selected,1,C7_BorageField,True
+M1-shuffled matched,1,C7_BorageField,True
+M0,1,C7_Kamahi,True
+M1,1,C7_Kamahi,True
+M2,1,C7_Kamahi,True
+M1-shuffled selected,1,C7_Kamahi,True
+M1-shuffled matched,1,C7_Kamahi,True
+M0,1,C7_Rewarewa,True
+M1,1,C7_Rewarewa,True
+M2,1,C7_Rewarewa,True
+M1-shuffled selected,1,C7_Rewarewa,True
+M1-shuffled matched,1,C7_Rewarewa,True
+M0,1,C8_ManukaBlend,True
+M1,1,C8_ManukaBlend,True
+M2,1,C8_ManukaBlend,True
+M1-shuffled selected,1,C8_ManukaBlend,True
+M1-shuffled matched,1,C8_ManukaBlend,True
+M0,1,C9_Manuka,True
+M1,1,C9_Manuka,True
+M2,1,C9_Manuka,True
+M1-shuffled selected,1,C9_Manuka,True
+M1-shuffled matched,1,C9_Manuka,True
+M0,2,C10_MultiFloral,True
+M1,2,C10_MultiFloral,True
+M2,2,C10_MultiFloral,True
+M1-shuffled selected,2,C10_MultiFloral,True
+M1-shuffled matched,2,C10_MultiFloral,True
+M0,2,C1_Clover,True
+M1,2,C1_Clover,True
+M2,2,C1_Clover,True
+M1-shuffled selected,2,C1_Clover,True
+M1-shuffled matched,2,C1_Clover,True
+M0,2,C7_BorageField,True
+M1,2,C7_BorageField,True
+M2,2,C7_BorageField,True
+M1-shuffled selected,2,C7_BorageField,True
+M1-shuffled matched,2,C7_BorageField,True
+M0,2,C7_Kamahi,True
+M1,2,C7_Kamahi,True
+M2,2,C7_Kamahi,True
+M1-shuffled selected,2,C7_Kamahi,True
+M1-shuffled matched,2,C7_Kamahi,True
+M0,2,C7_Rewarewa,True
+M1,2,C7_Rewarewa,True
+M2,2,C7_Rewarewa,True
+M1-shuffled selected,2,C7_Rewarewa,True
+M1-shuffled matched,2,C7_Rewarewa,True
+M0,2,C8_ManukaBlend,True
+M1,2,C8_ManukaBlend,True
+M2,2,C8_ManukaBlend,True
+M1-shuffled selected,2,C8_ManukaBlend,True
+M1-shuffled matched,2,C8_ManukaBlend,True
+M0,2,C9_Manuka,True
+M1,2,C9_Manuka,True
+M2,2,C9_Manuka,True
+M1-shuffled selected,2,C9_Manuka,True
+M1-shuffled matched,2,C9_Manuka,True

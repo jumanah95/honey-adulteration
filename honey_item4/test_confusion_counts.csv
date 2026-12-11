@@ -1,0 +1,466 @@
+model,seed,product,level,n,predicted_adulterated
+M0,0,C10_MultiFloral,0,25,0
+M0,0,C10_MultiFloral,5,25,0
+M0,0,C10_MultiFloral,50,25,25
+M0,0,C1_Clover,0,25,4
+M0,0,C1_Clover,5,25,25
+M0,0,C1_Clover,10,50,50
+M0,0,C1_Clover,25,50,50
+M0,0,C1_Clover,50,50,50
+M0,0,C7_BorageField,0,25,25
+M0,0,C7_BorageField,5,25,25
+M0,0,C7_BorageField,10,25,25
+M0,0,C7_BorageField,25,25,25
+M0,0,C7_BorageField,50,25,25
+M0,0,C7_Kamahi,0,25,25
+M0,0,C7_Kamahi,5,25,25
+M0,0,C7_Kamahi,10,25,25
+M0,0,C7_Kamahi,25,25,25
+M0,0,C7_Kamahi,50,25,25
+M0,0,C7_Rewarewa,0,25,25
+M0,0,C7_Rewarewa,5,25,25
+M0,0,C7_Rewarewa,10,25,25
+M0,0,C8_ManukaBlend,0,25,25
+M0,0,C8_ManukaBlend,5,25,25
+M0,0,C8_ManukaBlend,10,25,24
+M0,0,C8_ManukaBlend,25,25,25
+M0,0,C8_ManukaBlend,50,25,25
+M0,0,C9_Manuka,0,25,3
+M0,0,C9_Manuka,5,50,48
+M0,0,C9_Manuka,10,50,27
+M0,0,C9_Manuka,25,50,46
+M0,0,C9_Manuka,50,50,50
+M0,1,C10_MultiFloral,0,25,2
+M0,1,C10_MultiFloral,5,25,0
+M0,1,C10_MultiFloral,50,25,25
+M0,1,C1_Clover,0,25,25
+M0,1,C1_Clover,5,25,25
+M0,1,C1_Clover,10,50,50
+M0,1,C1_Clover,25,50,50
+M0,1,C1_Clover,50,50,50
+M0,1,C7_BorageField,0,25,25
+M0,1,C7_BorageField,5,25,25
+M0,1,C7_BorageField,10,25,25
+M0,1,C7_BorageField,25,25,25
+M0,1,C7_BorageField,50,25,25
+M0,1,C7_Kamahi,0,25,7
+M0,1,C7_Kamahi,5,25,25
+M0,1,C7_Kamahi,10,25,21
+M0,1,C7_Kamahi,25,25,25
+M0,1,C7_Kamahi,50,25,25
+M0,1,C7_Rewarewa,0,25,25
+M0,1,C7_Rewarewa,5,25,25
+M0,1,C7_Rewarewa,10,25,25
+M0,1,C8_ManukaBlend,0,25,25
+M0,1,C8_ManukaBlend,5,25,25
+M0,1,C8_ManukaBlend,10,25,25
+M0,1,C8_ManukaBlend,25,25,25
+M0,1,C8_ManukaBlend,50,25,25
+M0,1,C9_Manuka,0,25,3
+M0,1,C9_Manuka,5,50,4
+M0,1,C9_Manuka,10,50,27
+M0,1,C9_Manuka,25,50,25
+M0,1,C9_Manuka,50,50,50
+M0,2,C10_MultiFloral,0,25,2
+M0,2,C10_MultiFloral,5,25,0
+M0,2,C10_MultiFloral,50,25,25
+M0,2,C1_Clover,0,25,12
+M0,2,C1_Clover,5,25,25
+M0,2,C1_Clover,10,50,50
+M0,2,C1_Clover,25,50,50
+M0,2,C1_Clover,50,50,50
+M0,2,C7_BorageField,0,25,25
+M0,2,C7_BorageField,5,25,25
+M0,2,C7_BorageField,10,25,25
+M0,2,C7_BorageField,25,25,25
+M0,2,C7_BorageField,50,25,25
+M0,2,C7_Kamahi,0,25,25
+M0,2,C7_Kamahi,5,25,25
+M0,2,C7_Kamahi,10,25,25
+M0,2,C7_Kamahi,25,25,25
+M0,2,C7_Kamahi,50,25,25
+M0,2,C7_Rewarewa,0,25,25
+M0,2,C7_Rewarewa,5,25,25
+M0,2,C7_Rewarewa,10,25,25
+M0,2,C8_ManukaBlend,0,25,25
+M0,2,C8_ManukaBlend,5,25,25
+M0,2,C8_ManukaBlend,10,25,2
+M0,2,C8_ManukaBlend,25,25,25
+M0,2,C8_ManukaBlend,50,25,25
+M0,2,C9_Manuka,0,25,4
+M0,2,C9_Manuka,5,50,49
+M0,2,C9_Manuka,10,50,27
+M0,2,C9_Manuka,25,50,46
+M0,2,C9_Manuka,50,50,50
+M1,0,C10_MultiFloral,0,25,0
+M1,0,C10_MultiFloral,5,25,0
+M1,0,C10_MultiFloral,50,25,25
+M1,0,C1_Clover,0,25,14
+M1,0,C1_Clover,5,25,25
+M1,0,C1_Clover,10,50,50
+M1,0,C1_Clover,25,50,50
+M1,0,C1_Clover,50,50,50
+M1,0,C7_BorageField,0,25,25
+M1,0,C7_BorageField,5,25,25
+M1,0,C7_BorageField,10,25,25
+M1,0,C7_BorageField,25,25,25
+M1,0,C7_BorageField,50,25,25
+M1,0,C7_Kamahi,0,25,13
+M1,0,C7_Kamahi,5,25,24
+M1,0,C7_Kamahi,10,25,25
+M1,0,C7_Kamahi,25,25,25
+M1,0,C7_Kamahi,50,25,25
+M1,0,C7_Rewarewa,0,25,25
+M1,0,C7_Rewarewa,5,25,25
+M1,0,C7_Rewarewa,10,25,25
+M1,0,C8_ManukaBlend,0,25,25
+M1,0,C8_ManukaBlend,5,25,25
+M1,0,C8_ManukaBlend,10,25,25
+M1,0,C8_ManukaBlend,25,25,25
+M1,0,C8_ManukaBlend,50,25,25
+M1,0,C9_Manuka,0,25,25
+M1,0,C9_Manuka,5,50,50
+M1,0,C9_Manuka,10,50,50
+M1,0,C9_Manuka,25,50,50
+M1,0,C9_Manuka,50,50,50
+M1,1,C10_MultiFloral,0,25,2
+M1,1,C10_MultiFloral,5,25,0
+M1,1,C10_MultiFloral,50,25,25
+M1,1,C1_Clover,0,25,20
+M1,1,C1_Clover,5,25,25
+M1,1,C1_Clover,10,50,50
+M1,1,C1_Clover,25,50,50
+M1,1,C1_Clover,50,50,50
+M1,1,C7_BorageField,0,25,25
+M1,1,C7_BorageField,5,25,25
+M1,1,C7_BorageField,10,25,25
+M1,1,C7_BorageField,25,25,25
+M1,1,C7_BorageField,50,25,25
+M1,1,C7_Kamahi,0,25,0
+M1,1,C7_Kamahi,5,25,24
+M1,1,C7_Kamahi,10,25,22
+M1,1,C7_Kamahi,25,25,25
+M1,1,C7_Kamahi,50,25,25
+M1,1,C7_Rewarewa,0,25,23
+M1,1,C7_Rewarewa,5,25,25
+M1,1,C7_Rewarewa,10,25,25
+M1,1,C8_ManukaBlend,0,25,25
+M1,1,C8_ManukaBlend,5,25,25
+M1,1,C8_ManukaBlend,10,25,24
+M1,1,C8_ManukaBlend,25,25,25
+M1,1,C8_ManukaBlend,50,25,25
+M1,1,C9_Manuka,0,25,3
+M1,1,C9_Manuka,5,50,4
+M1,1,C9_Manuka,10,50,27
+M1,1,C9_Manuka,25,50,27
+M1,1,C9_Manuka,50,50,50
+M1,2,C10_MultiFloral,0,25,2
+M1,2,C10_MultiFloral,5,25,0
+M1,2,C10_MultiFloral,50,25,25
+M1,2,C1_Clover,0,25,25
+M1,2,C1_Clover,5,25,25
+M1,2,C1_Clover,10,50,50
+M1,2,C1_Clover,25,50,50
+M1,2,C1_Clover,50,50,50
+M1,2,C7_BorageField,0,25,25
+M1,2,C7_BorageField,5,25,25
+M1,2,C7_BorageField,10,25,25
+M1,2,C7_BorageField,25,25,25
+M1,2,C7_BorageField,50,25,25
+M1,2,C7_Kamahi,0,25,25
+M1,2,C7_Kamahi,5,25,25
+M1,2,C7_Kamahi,10,25,25
+M1,2,C7_Kamahi,25,25,25
+M1,2,C7_Kamahi,50,25,25
+M1,2,C7_Rewarewa,0,25,25
+M1,2,C7_Rewarewa,5,25,25
+M1,2,C7_Rewarewa,10,25,25
+M1,2,C8_ManukaBlend,0,25,25
+M1,2,C8_ManukaBlend,5,25,25
+M1,2,C8_ManukaBlend,10,25,2
+M1,2,C8_ManukaBlend,25,25,25
+M1,2,C8_ManukaBlend,50,25,25
+M1,2,C9_Manuka,0,25,5
+M1,2,C9_Manuka,5,50,49
+M1,2,C9_Manuka,10,50,27
+M1,2,C9_Manuka,25,50,46
+M1,2,C9_Manuka,50,50,50
+M1-shuffled,0,C10_MultiFloral,0,25,0
+M1-shuffled,0,C10_MultiFloral,5,25,0
+M1-shuffled,0,C10_MultiFloral,50,25,25
+M1-shuffled,0,C1_Clover,0,25,14
+M1-shuffled,0,C1_Clover,5,25,25
+M1-shuffled,0,C1_Clover,10,50,50
+M1-shuffled,0,C1_Clover,25,50,50
+M1-shuffled,0,C1_Clover,50,50,50
+M1-shuffled,0,C7_BorageField,0,25,25
+M1-shuffled,0,C7_BorageField,5,25,25
+M1-shuffled,0,C7_BorageField,10,25,25
+M1-shuffled,0,C7_BorageField,25,25,25
+M1-shuffled,0,C7_BorageField,50,25,25
+M1-shuffled,0,C7_Kamahi,0,25,25
+M1-shuffled,0,C7_Kamahi,5,25,25
+M1-shuffled,0,C7_Kamahi,10,25,25
+M1-shuffled,0,C7_Kamahi,25,25,25
+M1-shuffled,0,C7_Kamahi,50,25,25
+M1-shuffled,0,C7_Rewarewa,0,25,25
+M1-shuffled,0,C7_Rewarewa,5,25,25
+M1-shuffled,0,C7_Rewarewa,10,25,25
+M1-shuffled,0,C8_ManukaBlend,0,25,25
+M1-shuffled,0,C8_ManukaBlend,5,25,25
+M1-shuffled,0,C8_ManukaBlend,10,25,25
+M1-shuffled,0,C8_ManukaBlend,25,25,25
+M1-shuffled,0,C8_ManukaBlend,50,25,25
+M1-shuffled,0,C9_Manuka,0,25,25
+M1-shuffled,0,C9_Manuka,5,50,50
+M1-shuffled,0,C9_Manuka,10,50,50
+M1-shuffled,0,C9_Manuka,25,50,50
+M1-shuffled,0,C9_Manuka,50,50,50
+M1-shuffled,1,C10_MultiFloral,0,25,2
+M1-shuffled,1,C10_MultiFloral,5,25,0
+M1-shuffled,1,C10_MultiFloral,50,25,25
+M1-shuffled,1,C1_Clover,0,25,8
+M1-shuffled,1,C1_Clover,5,25,25
+M1-shuffled,1,C1_Clover,10,50,50
+M1-shuffled,1,C1_Clover,25,50,50
+M1-shuffled,1,C1_Clover,50,50,50
+M1-shuffled,1,C7_BorageField,0,25,25
+M1-shuffled,1,C7_BorageField,5,25,25
+M1-shuffled,1,C7_BorageField,10,25,25
+M1-shuffled,1,C7_BorageField,25,25,25
+M1-shuffled,1,C7_BorageField,50,25,25
+M1-shuffled,1,C7_Kamahi,0,25,0
+M1-shuffled,1,C7_Kamahi,5,25,24
+M1-shuffled,1,C7_Kamahi,10,25,16
+M1-shuffled,1,C7_Kamahi,25,25,25
+M1-shuffled,1,C7_Kamahi,50,25,25
+M1-shuffled,1,C7_Rewarewa,0,25,25
+M1-shuffled,1,C7_Rewarewa,5,25,25
+M1-shuffled,1,C7_Rewarewa,10,25,25
+M1-shuffled,1,C8_ManukaBlend,0,25,25
+M1-shuffled,1,C8_ManukaBlend,5,25,25
+M1-shuffled,1,C8_ManukaBlend,10,25,25
+M1-shuffled,1,C8_ManukaBlend,25,25,25
+M1-shuffled,1,C8_ManukaBlend,50,25,25
+M1-shuffled,1,C9_Manuka,0,25,5
+M1-shuffled,1,C9_Manuka,5,50,22
+M1-shuffled,1,C9_Manuka,10,50,27
+M1-shuffled,1,C9_Manuka,25,50,29
+M1-shuffled,1,C9_Manuka,50,50,50
+M1-shuffled,2,C10_MultiFloral,0,25,2
+M1-shuffled,2,C10_MultiFloral,5,25,0
+M1-shuffled,2,C10_MultiFloral,50,25,25
+M1-shuffled,2,C1_Clover,0,25,0
+M1-shuffled,2,C1_Clover,5,25,25
+M1-shuffled,2,C1_Clover,10,50,50
+M1-shuffled,2,C1_Clover,25,50,50
+M1-shuffled,2,C1_Clover,50,50,50
+M1-shuffled,2,C7_BorageField,0,25,25
+M1-shuffled,2,C7_BorageField,5,25,25
+M1-shuffled,2,C7_BorageField,10,25,25
+M1-shuffled,2,C7_BorageField,25,25,25
+M1-shuffled,2,C7_BorageField,50,25,25
+M1-shuffled,2,C7_Kamahi,0,25,25
+M1-shuffled,2,C7_Kamahi,5,25,25
+M1-shuffled,2,C7_Kamahi,10,25,25
+M1-shuffled,2,C7_Kamahi,25,25,25
+M1-shuffled,2,C7_Kamahi,50,25,25
+M1-shuffled,2,C7_Rewarewa,0,25,25
+M1-shuffled,2,C7_Rewarewa,5,25,25
+M1-shuffled,2,C7_Rewarewa,10,25,25
+M1-shuffled,2,C8_ManukaBlend,0,25,25
+M1-shuffled,2,C8_ManukaBlend,5,25,25
+M1-shuffled,2,C8_ManukaBlend,10,25,4
+M1-shuffled,2,C8_ManukaBlend,25,25,25
+M1-shuffled,2,C8_ManukaBlend,50,25,25
+M1-shuffled,2,C9_Manuka,0,25,5
+M1-shuffled,2,C9_Manuka,5,50,49
+M1-shuffled,2,C9_Manuka,10,50,27
+M1-shuffled,2,C9_Manuka,25,50,46
+M1-shuffled,2,C9_Manuka,50,50,50
+M1-shuffled (matched epoch),0,C10_MultiFloral,0,25,0
+M1-shuffled (matched epoch),0,C10_MultiFloral,5,25,0
+M1-shuffled (matched epoch),0,C10_MultiFloral,50,25,25
+M1-shuffled (matched epoch),0,C1_Clover,0,25,20
+M1-shuffled (matched epoch),0,C1_Clover,5,25,25
+M1-shuffled (matched epoch),0,C1_Clover,10,50,50
+M1-shuffled (matched epoch),0,C1_Clover,25,50,50
+M1-shuffled (matched epoch),0,C1_Clover,50,50,50
+M1-shuffled (matched epoch),0,C7_BorageField,0,25,25
+M1-shuffled (matched epoch),0,C7_BorageField,5,25,25
+M1-shuffled (matched epoch),0,C7_BorageField,10,25,25
+M1-shuffled (matched epoch),0,C7_BorageField,25,25,25
+M1-shuffled (matched epoch),0,C7_BorageField,50,25,25
+M1-shuffled (matched epoch),0,C7_Kamahi,0,25,25
+M1-shuffled (matched epoch),0,C7_Kamahi,5,25,25
+M1-shuffled (matched epoch),0,C7_Kamahi,10,25,25
+M1-shuffled (matched epoch),0,C7_Kamahi,25,25,25
+M1-shuffled (matched epoch),0,C7_Kamahi,50,25,25
+M1-shuffled (matched epoch),0,C7_Rewarewa,0,25,25
+M1-shuffled (matched epoch),0,C7_Rewarewa,5,25,25
+M1-shuffled (matched epoch),0,C7_Rewarewa,10,25,25
+M1-shuffled (matched epoch),0,C8_ManukaBlend,0,25,25
+M1-shuffled (matched epoch),0,C8_ManukaBlend,5,25,25
+M1-shuffled (matched epoch),0,C8_ManukaBlend,10,25,25
+M1-shuffled (matched epoch),0,C8_ManukaBlend,25,25,25
+M1-shuffled (matched epoch),0,C8_ManukaBlend,50,25,25
+M1-shuffled (matched epoch),0,C9_Manuka,0,25,25
+M1-shuffled (matched epoch),0,C9_Manuka,5,50,50
+M1-shuffled (matched epoch),0,C9_Manuka,10,50,50
+M1-shuffled (matched epoch),0,C9_Manuka,25,50,50
+M1-shuffled (matched epoch),0,C9_Manuka,50,50,50
+M1-shuffled (matched epoch),1,C10_MultiFloral,0,25,2
+M1-shuffled (matched epoch),1,C10_MultiFloral,5,25,0
+M1-shuffled (matched epoch),1,C10_MultiFloral,50,25,25
+M1-shuffled (matched epoch),1,C1_Clover,0,25,8
+M1-shuffled (matched epoch),1,C1_Clover,5,25,25
+M1-shuffled (matched epoch),1,C1_Clover,10,50,50
+M1-shuffled (matched epoch),1,C1_Clover,25,50,50
+M1-shuffled (matched epoch),1,C1_Clover,50,50,50
+M1-shuffled (matched epoch),1,C7_BorageField,0,25,25
+M1-shuffled (matched epoch),1,C7_BorageField,5,25,25
+M1-shuffled (matched epoch),1,C7_BorageField,10,25,25
+M1-shuffled (matched epoch),1,C7_BorageField,25,25,25
+M1-shuffled (matched epoch),1,C7_BorageField,50,25,25
+M1-shuffled (matched epoch),1,C7_Kamahi,0,25,0
+M1-shuffled (matched epoch),1,C7_Kamahi,5,25,24
+M1-shuffled (matched epoch),1,C7_Kamahi,10,25,16
+M1-shuffled (matched epoch),1,C7_Kamahi,25,25,25
+M1-shuffled (matched epoch),1,C7_Kamahi,50,25,25
+M1-shuffled (matched epoch),1,C7_Rewarewa,0,25,25
+M1-shuffled (matched epoch),1,C7_Rewarewa,5,25,25
+M1-shuffled (matched epoch),1,C7_Rewarewa,10,25,25
+M1-shuffled (matched epoch),1,C8_ManukaBlend,0,25,25
+M1-shuffled (matched epoch),1,C8_ManukaBlend,5,25,25
+M1-shuffled (matched epoch),1,C8_ManukaBlend,10,25,25
+M1-shuffled (matched epoch),1,C8_ManukaBlend,25,25,25
+M1-shuffled (matched epoch),1,C8_ManukaBlend,50,25,25
+M1-shuffled (matched epoch),1,C9_Manuka,0,25,3
+M1-shuffled (matched epoch),1,C9_Manuka,5,50,1
+M1-shuffled (matched epoch),1,C9_Manuka,10,50,27
+M1-shuffled (matched epoch),1,C9_Manuka,25,50,25
+M1-shuffled (matched epoch),1,C9_Manuka,50,50,50
+M1-shuffled (matched epoch),2,C10_MultiFloral,0,25,2
+M1-shuffled (matched epoch),2,C10_MultiFloral,5,25,0
+M1-shuffled (matched epoch),2,C10_MultiFloral,50,25,25
+M1-shuffled (matched epoch),2,C1_Clover,0,25,25
+M1-shuffled (matched epoch),2,C1_Clover,5,25,25
+M1-shuffled (matched epoch),2,C1_Clover,10,50,50
+M1-shuffled (matched epoch),2,C1_Clover,25,50,50
+M1-shuffled (matched epoch),2,C1_Clover,50,50,50
+M1-shuffled (matched epoch),2,C7_BorageField,0,25,25
+M1-shuffled (matched epoch),2,C7_BorageField,5,25,25
+M1-shuffled (matched epoch),2,C7_BorageField,10,25,25
+M1-shuffled (matched epoch),2,C7_BorageField,25,25,25
+M1-shuffled (matched epoch),2,C7_BorageField,50,25,25
+M1-shuffled (matched epoch),2,C7_Kamahi,0,25,25
+M1-shuffled (matched epoch),2,C7_Kamahi,5,25,25
+M1-shuffled (matched epoch),2,C7_Kamahi,10,25,25
+M1-shuffled (matched epoch),2,C7_Kamahi,25,25,25
+M1-shuffled (matched epoch),2,C7_Kamahi,50,25,25
+M1-shuffled (matched epoch),2,C7_Rewarewa,0,25,25
+M1-shuffled (matched epoch),2,C7_Rewarewa,5,25,25
+M1-shuffled (matched epoch),2,C7_Rewarewa,10,25,25
+M1-shuffled (matched epoch),2,C8_ManukaBlend,0,25,25
+M1-shuffled (matched epoch),2,C8_ManukaBlend,5,25,25
+M1-shuffled (matched epoch),2,C8_ManukaBlend,10,25,4
+M1-shuffled (matched epoch),2,C8_ManukaBlend,25,25,25
+M1-shuffled (matched epoch),2,C8_ManukaBlend,50,25,25
+M1-shuffled (matched epoch),2,C9_Manuka,0,25,5
+M1-shuffled (matched epoch),2,C9_Manuka,5,50,49
+M1-shuffled (matched epoch),2,C9_Manuka,10,50,27
+M1-shuffled (matched epoch),2,C9_Manuka,25,50,46
+M1-shuffled (matched epoch),2,C9_Manuka,50,50,50
+M2,0,C10_MultiFloral,0,25,0
+M2,0,C10_MultiFloral,5,25,0
+M2,0,C10_MultiFloral,50,25,25
+M2,0,C1_Clover,0,25,23
+M2,0,C1_Clover,5,25,25
+M2,0,C1_Clover,10,50,50
+M2,0,C1_Clover,25,50,50
+M2,0,C1_Clover,50,50,50
+M2,0,C7_BorageField,0,25,25
+M2,0,C7_BorageField,5,25,25
+M2,0,C7_BorageField,10,25,25
+M2,0,C7_BorageField,25,25,25
+M2,0,C7_BorageField,50,25,25
+M2,0,C7_Kamahi,0,25,21
+M2,0,C7_Kamahi,5,25,24
+M2,0,C7_Kamahi,10,25,25
+M2,0,C7_Kamahi,25,25,25
+M2,0,C7_Kamahi,50,25,25
+M2,0,C7_Rewarewa,0,25,25
+M2,0,C7_Rewarewa,5,25,25
+M2,0,C7_Rewarewa,10,25,25
+M2,0,C8_ManukaBlend,0,25,25
+M2,0,C8_ManukaBlend,5,25,25
+M2,0,C8_ManukaBlend,10,25,25
+M2,0,C8_ManukaBlend,25,25,25
+M2,0,C8_ManukaBlend,50,25,25
+M2,0,C9_Manuka,0,25,25
+M2,0,C9_Manuka,5,50,50
+M2,0,C9_Manuka,10,50,50
+M2,0,C9_Manuka,25,50,50
+M2,0,C9_Manuka,50,50,50
+M2,1,C10_MultiFloral,0,25,2
+M2,1,C10_MultiFloral,5,25,0
+M2,1,C10_MultiFloral,50,25,25
+M2,1,C1_Clover,0,25,20
+M2,1,C1_Clover,5,25,25
+M2,1,C1_Clover,10,50,50
+M2,1,C1_Clover,25,50,50
+M2,1,C1_Clover,50,50,50
+M2,1,C7_BorageField,0,25,25
+M2,1,C7_BorageField,5,25,25
+M2,1,C7_BorageField,10,25,25
+M2,1,C7_BorageField,25,25,25
+M2,1,C7_BorageField,50,25,25
+M2,1,C7_Kamahi,0,25,0
+M2,1,C7_Kamahi,5,25,25
+M2,1,C7_Kamahi,10,25,23
+M2,1,C7_Kamahi,25,25,25
+M2,1,C7_Kamahi,50,25,25
+M2,1,C7_Rewarewa,0,25,23
+M2,1,C7_Rewarewa,5,25,25
+M2,1,C7_Rewarewa,10,25,25
+M2,1,C8_ManukaBlend,0,25,25
+M2,1,C8_ManukaBlend,5,25,25
+M2,1,C8_ManukaBlend,10,25,24
+M2,1,C8_ManukaBlend,25,25,25
+M2,1,C8_ManukaBlend,50,25,25
+M2,1,C9_Manuka,0,25,3
+M2,1,C9_Manuka,5,50,4
+M2,1,C9_Manuka,10,50,27
+M2,1,C9_Manuka,25,50,27
+M2,1,C9_Manuka,50,50,50
+M2,2,C10_MultiFloral,0,25,2
+M2,2,C10_MultiFloral,5,25,0
+M2,2,C10_MultiFloral,50,25,25
+M2,2,C1_Clover,0,25,25
+M2,2,C1_Clover,5,25,25
+M2,2,C1_Clover,10,50,50
+M2,2,C1_Clover,25,50,50
+M2,2,C1_Clover,50,50,50
+M2,2,C7_BorageField,0,25,25
+M2,2,C7_BorageField,5,25,25
+M2,2,C7_BorageField,10,25,25
+M2,2,C7_BorageField,25,25,25
+M2,2,C7_BorageField,50,25,25
+M2,2,C7_Kamahi,0,25,25
+M2,2,C7_Kamahi,5,25,25
+M2,2,C7_Kamahi,10,25,25
+M2,2,C7_Kamahi,25,25,25
+M2,2,C7_Kamahi,50,25,25
+M2,2,C7_Rewarewa,0,25,25
+M2,2,C7_Rewarewa,5,25,25
+M2,2,C7_Rewarewa,10,25,25
+M2,2,C8_ManukaBlend,0,25,25
+M2,2,C8_ManukaBlend,5,25,25
+M2,2,C8_ManukaBlend,10,25,3
+M2,2,C8_ManukaBlend,25,25,25
+M2,2,C8_ManukaBlend,50,25,25
+M2,2,C9_Manuka,0,25,5
+M2,2,C9_Manuka,5,50,49
+M2,2,C9_Manuka,10,50,27
+M2,2,C9_Manuka,25,50,47
+M2,2,C9_Manuka,50,50,50
