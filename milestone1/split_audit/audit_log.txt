@@ -1,0 +1,3 @@
+images reconstructed: 228 (all blocks of 25 rows)
+every image has exactly one role in every outer and inner fold: OK
+leakage checks in src/splits.py: passed
