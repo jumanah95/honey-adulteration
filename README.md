@@ -2,6 +2,7 @@
 
 CS4085 Deep Learning, Fall 2026, Effat University. Supervisor: Dr Naila Marir, Effat College of Engineering.
 Team: Aseel Bajaber (S21207535), Jumanah AlNahdi (S21207511).
+The final research paper and research poster were submitted separately through Blackboard.
 
 ## 1. What the project does
 
@@ -13,9 +14,9 @@ We detect sugar-syrup adulteration in honey from hyperspectral spectra (128 band
 | **M1** | M0 plus an auxiliary concentration-regression head, Linear(64→1), used only during training (multi-task learning). λ ∈ {0.1, 0.5, 1.0}. |
 | **M2** | M1's detection path quantized to INT8 with ONNX Runtime static post-training quantization (QDQ; QUInt8 activations, QInt8 weights, MinMax calibration on training data). |
 
-Hypotheses: **H1**, M1 improves low-level detection on unseen products without more false alarms; **H2**, M2 is smaller and faster while keeping M1's quality. Neither hypothesis was supported (see the paper).
+Hypotheses: **H1**, M1 improves low-level detection on unseen products while limiting the increase in false alarms; **H2**, M2 reduces file size and latency while preserving useful detection performance. Neither full hypothesis was supported; M2 achieved the file-size target.
 
-Evaluation: nested leave-one-product-out (7 outer folds, 6 inner folds each), seeds 0, 1 and 2. Acquisitions 1–5 are development data. Acquisition 6 is the test set, opened once on 2026-12-11 16:46:16 (`results/honey_item4/test_opened.txt`), after every choice was frozen (`results/honey_item4/protocol_frozen.json`).
+Evaluation: nested leave-one-product-out (7 outer folds, 6 inner folds each), seeds 0, 1 and 2. Acquisitions 1–5 are development data. Acquisition 6 is the final test set, evaluated on 2026-12-11 16:46:16 (`results/honey_item4/test_opened.txt`), after the model and evaluation protocol were frozen (`results/honey_item4/protocol_frozen.json`).
 
 ## 2. Dataset
 
@@ -62,7 +63,9 @@ results/
   honey_item4/            test results, paired differences, per-product results, sizes,
                           benchmark timings, operator profile, frozen protocol, environment, logits
   paper_figures/          tables and figures used in the paper
-paper/                    LaTeX source (ACL template) and 1_Report.pdf
+HoneySense_Demo.html      standalone browser-based research demo
+README.md                 project documentation
+requirements.txt          Python dependencies
 ```
 
 Model weights (`.pt`, `.onnx`) are not stored; the scripts recreate them. Their SHA-256 hashes are in `results/honey_item4/protocol_frozen.json`.
@@ -78,38 +81,40 @@ Recorded versions: Python 3.13.18, torch 2.14.1+cpu, onnxruntime 1.32.0, torchin
 
 ## 5. Train and evaluate (full pipeline, in this order)
 
-Run every command from the repository root. `DATA=data/adulteration_dataset_26_08_2021.csv`.
+Run every command from the repository root. Use a **new output directory** (change `RUN` if it already exists) for a full rerun so existing result files and frozen model hashes are not reused or overwritten. The repository ships saved results but not model weights; reusing the original output directory can cause the scripts to skip model reconstruction.
 
 ```bash
 DATA=data/adulteration_dataset_26_08_2021.csv
+RUN=reproduced_run
 
 # 1. Data preparation and split
-python code/dataset_analysis.py  --data $DATA --out results/milestone1
-python code/make_splits.py       --data $DATA --out results/milestone1
-python code/make_split_audit.py  --data $DATA --out results/milestone1/split_audit
+python code/dataset_analysis.py  --data $DATA --out "$RUN"/milestone1
+python code/make_splits.py       --data $DATA --out "$RUN"/milestone1
+python code/make_split_audit.py  --data $DATA --out "$RUN"/milestone1/split_audit
 
 # 2. M0 and M1 (training, model selection on inner folds, development results)
-python code/train_m0.py          --data $DATA --out results/results_m0     # add --quick for a 2-minute check
-python code/train_m1.py          --data $DATA --out results/results_m1     # add --quick for a short check
-python code/retrain_m1_final.py  --data $DATA --out results/results_m1     # rebuilds final M1 models, checks results
+python code/train_m0.py          --data $DATA --out "$RUN"/results_m0     # add --quick for a 2-minute check
+python code/train_m1.py          --data $DATA --out "$RUN"/results_m1     # add --quick for a short check
+python code/retrain_m1_final.py  --data $DATA --out "$RUN"/results_m1     # rebuilds final M1 models, checks results
 
 # 3. Ablation (M1-shuffled), M2 (INT8 PTQ) and cost, development data only
-python code/run_item3.py         --data $DATA --out results/honey_item3    # add --quick for a short check
+python code/run_item3.py         --data $DATA --out "$RUN"/honey_item3    # add --quick for a short check
 python code/check_shuffle_acq.py $DATA
-python code/item3_extra_tables.py $DATA results/honey_item3
+python code/item3_extra_tables.py $DATA "$RUN"/honey_item3
 
 # 4. Final test on acquisition 6 (opened once), sizes, benchmark
-python code/run_item4.py         --data $DATA --item3 results/honey_item3 --out results/honey_item4
+python code/run_item4.py         --data $DATA --item3 "$RUN"/honey_item3 --out "$RUN"/honey_item4
 
 # 5. Paper tables and figures (from saved results only; no dataset or torch needed)
-python code/make_paper_figures_tables.py --results results --out results/paper_figures
+python code/make_paper_figures_tables.py --results "$RUN" --out "$RUN"/paper_figures
 ```
 
-Optional: `python code/pilot_m1.py --data $DATA --out results/honey_pilot --m0_curves results/results_m0/curves_m0.csv` (seed-0 pilot). `profile_m0.py` and `fig_m0_arch.py` take no arguments and write to the current folder.
+Optional: `python code/pilot_m1.py --data $DATA --out "$RUN"/honey_pilot --m0_curves "$RUN"/results_m0/curves_m0.csv` (seed-0 pilot). `profile_m0.py` and `fig_m0_arch.py` take no arguments and write to the current folder.
 
 Notes:
+- For a quick check, run individual scripts with `--quick` where supported; quick outputs are not substitutes for the final experiments.
 - Default output folders inside `run_item3.py`, `run_item4.py` and `pilot_m1.py` point to Google Drive (`/content/drive/MyDrive/...`), where we ran them. Always pass `--out` (and `--item3`) as above.
-- `run_item4.py` writes `protocol_frozen.json` before reading acquisition 6. If this file already exists in the output folder, the script checks that every model file has the same hash and stops otherwise. To rerun from scratch, use a new `--out` folder. If `logits_test_and_dev.npz` exists, the script reuses it and does not read acquisition 6 again.
+- `run_item4.py` writes `protocol_frozen.json` before evaluating acquisition 6. If this file already exists in the output folder, the script checks that every model file has the same hash and stops otherwise. To rerun from scratch, use a new `--out` folder. If `logits_test_and_dev.npz` exists, the script reuses the saved logits for later analyses.
 - Training is seeded (seeds 0, 1, 2 set initial weights and batch order). `run_item3.py` and `run_item4.py` check that the rebuilt models reproduce the saved development results (105 checks passed in our run).
 
 ## 6. Reproduce each table and figure in the paper
@@ -122,14 +127,20 @@ Notes:
 | Table 4 (paired differences) | `make_paper_figures_tables.py` | `results/paper_figures/table4_paired_differences.csv` |
 | Table 5 (E1 per product and seed) | `make_paper_figures_tables.py` | `results/paper_figures/table5_e1_per_product.csv` |
 | Table 6 (development vs. test) | `make_paper_figures_tables.py` | `results/paper_figures/table6_dev_vs_test.csv` |
-| Figure 1 (M2 architecture) | diagram | `paper/fig1_m2_arch.png` |
+| Figure 1 (M2 architecture) | Schematic based on `code/src/model_m0.py`, `code/train_m1.py` and the INT8 export in `code/run_item3.py` | Included in the submitted report; no standalone figure-generation script is provided |
 | Figure 2 (test results) | `make_paper_figures_tables.py` | `results/paper_figures/fig2_test.png` |
 | Figure 3 (latency) | `make_paper_figures_tables.py` | `results/paper_figures/fig3_latency.png` |
 | Figure 4 (error analysis) | `make_paper_figures_tables.py` | `results/paper_figures/fig4_error.png` |
 | Figure 5 (M0 loss curves) | `train_m0.py` | `results/results_m0/fig_m0_loss_curves.png` |
 | Operator profile, calibration-range check, file sizes | `run_item4.py` | `results/honey_item4/operator_profile.csv`, `calibration_range_check.csv`, `onnx_sizes_21_folds.csv` |
 
-Step 5 alone reproduces every result table and figure from the saved files in a few seconds.
+To reproduce **Tables 2–6 and Figures 2–5** directly from the committed result files, without retraining or downloading the dataset:
+
+```bash
+python code/make_paper_figures_tables.py --results results --out reproduced_figures
+```
+
+Table 1 is available from `results/milestone1/counts_product_x_level.csv` and can be regenerated with the data-preparation command above.
 
 ## 7. Hardware and compute
 
@@ -141,19 +152,22 @@ Step 5 alone reproduces every result table and figure from the saved files in a 
 
 Test set (acquisition 6, 950 spectra from 38 images; mean ± std over 3 seeds; argmax threshold; pooled):
 
-| Model | Acc. | Bal. acc. | F1 | Low-level det. | False alarm | Size (MB) | Latency (ms, batch 1) |
+| Model | Acc. (%) | Bal. acc. (%) | F1 (%) | Low-level det. (%) | False alarm (%) | Size (MB) | Latency (ms, batch 1) |
 |---|---|---|---|---|---|---|---|
 | M0 | 79.3 ± 3.9 | 62.4 ± 3.0 | 87.5 ± 2.6 | 81.6 ± 5.9 | 64.2 ± 3.1 | 0.198 | 0.0208 |
 | M1 | 79.6 ± 3.8 | 61.2 ± 3.5 | 87.8 ± 2.7 | 83.6 ± 9.2 | 68.0 ± 10.5 | 0.198 | 0.0209 |
 | M2 | 79.2 ± 2.6 | 59.6 ± 4.0 | 87.6 ± 2.1 | 83.8 ± 9.0 | 71.2 ± 13.6 | 0.055–0.056 | 0.0253 |
 
+Each exported detection model has 49,154 parameters. M1 has 65 additional parameters during training only.
+
 All result files are in `results/`. The main ones are `results/honey_item4/test_summary.csv` (test), `results/honey_item4/test_paired_differences.csv` (E1–E4) and `results/honey_item3/table_heldout.csv` (development).
 
-## 9. Citation and license
+## 9. Research portfolio and demo
+
+- [Public GitHub repository / research portfolio](https://github.com/jumanah95/honey-adulteration)
+- [Recorded video demo](https://drive.google.com/file/d/1R_LplSJ1JzS1uR6jivz944TnALefknKm/view?usp=sharing)
+- [Interactive HoneySense HTML demo](HoneySense_Demo.html): download the file and open it in a web browser.
+
+## 10. Citation and license
 
 Dataset: Phillips et al. (2021), CC BY 4.0. Code: written for CS4085 coursework.
-
-## Project Demo
-
-- [Video Demo](https://drive.google.com/file/d/1R_LplSJ1JzS1uR6jivz944TnALefknKm/view?usp=sharing)
-- Interactive HoneySense demo: Available in the `demo/` folder. Download the HTML file and open it in a web browser.
