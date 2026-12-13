@@ -20,7 +20,7 @@ Evaluation: nested leave-one-product-out (7 outer folds, 6 inner folds each), se
 
 ## 2. Dataset
 
-The dataset is public (CC BY 4.0) and is **not** stored in this repository.
+The dataset is publicly available through the following link:
 
 Phillips, T., Coleman, B., Takano, S., & Abdulla, W. (2021). *Hyperspectral Imaging adulterated honey dataset*. University of Auckland. https://doi.org/10.17608/k6.auckland.16441686
 
