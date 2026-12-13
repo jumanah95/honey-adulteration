@@ -2,7 +2,6 @@
 
 CS4085 Deep Learning, Fall 2026, Effat University. Supervisor: Dr Naila Marir, Effat College of Engineering.
 Team: Aseel Bajaber (S21207535), Jumanah AlNahdi (S21207511).
-Paper: [`paper/1_Report.pdf`](paper/1_Report.pdf)
 
 ## 1. What the project does
 
@@ -153,3 +152,8 @@ All result files are in `results/`. The main ones are `results/honey_item4/test_
 ## 9. Citation and license
 
 Dataset: Phillips et al. (2021), CC BY 4.0. Code: written for CS4085 coursework.
+
+## Project Demo
+
+- [Video Demo](https://drive.google.com/file/d/1R_LplSJ1JzS1uR6jivz944TnALefknKm/view?usp=sharing)
+- Interactive HoneySense demo: Available in the `demo/` folder. Download the HTML file and open it in a web browser.
